@@ -4,3 +4,8 @@ lab2
 *.exe
 *.out
 *.app
+
+# Ignore all files without an extension (like compiled C binaries)
+*
+!*.*
+!*/
